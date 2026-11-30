@@ -1,6 +1,6 @@
 # Minimalist LaTeX Template for Academic Presentations
 
-This repository contains a [LaTeX](https://github.com/latex3/latex2e) template to create an academic presentation. The template uses the [Beamer class](https://github.com/josephwright/beamer). The template follows typographical best practices and has a minimalist design. The template is particularly well suited for research presentations. It is designed to convey scientific arguments and results effectively. The repository also contains a variant of the template to create a wide, 16:9 presentation.
+This repository contains a [LaTeX](https://github.com/latex3/latex2e) template to create an academic presentation. The template uses the [Beamer class](https://github.com/josephwright/beamer). The template follows typographical best practices and has a minimalist design. The template is particularly well suited for research presentations. It is designed to convey scientific arguments and results effectively.
 
 ## Documentation
 
@@ -8,7 +8,7 @@ The template is documented at https://pascalmichaillat.org/c/.
 
 ## Preview
 
-The presentation produced by the template can be viewed at https://pascalmichaillat.org/c.pdf. The 16:9 presentation can be viewed at https://pascalmichaillat.org/cw.pdf.
+The presentation produced by the template can be viewed at https://pascalmichaillat.org/c.pdf. The wide, 16:9 version of the presentation can be viewed at https://pascalmichaillat.org/cw.pdf.
 
 ## Usage
 
@@ -19,7 +19,7 @@ The presentation produced by the template can be viewed at https://pascalmichail
 - The LaTeX style file `presentation.sty` formats the presentation. It must be included in the same folder as `presentation.tex`. It can be modified to alter the presentation's format.
 - The file `presentation.pdf` is not required to use the template. It only illustrates the output of the template. It will be overwritten when `presentation.tex` is compiled.
 
-To produce a wide presentation with 16:9 aspect ratio, edit the LaTeX file `wide.tex` instead of `presentation.tex` and follow the same steps. The wide presentation uses the same `presentation.sty` and `figures.pdf` files. Compiling `wide.tex` with pdfTeX writes `wide.pdf`.
+To produce a wide presentation with 16:9 aspect ratio, edit the LaTeX file `wide.tex` instead of `presentation.tex` and follow the same steps. The wide presentation uses the same style file and figure file. Compiling `wide.tex` with pdfTeX writes `wide.pdf`.
 
 ## Software
 
@@ -34,10 +34,10 @@ This repository is licensed under the [MIT License](LICENSE.md).
 
 - [Beveridgean Phillips Curve](https://pascalmichaillat.org/15p.pdf) (by P. Michaillat and E. Saez)
 - [Modeling Migration-Induced Unemployment](https://pascalmichaillat.org/14p.pdf) (by P. Michaillat)
+- [u* = √uv: The Full-Employment Rate of Unemployment in the United States](https://pascalmichaillat.org/13p.pdf) (by P. Michaillat and E. Saez)
 - [Does Skill Abundance Still Matter? The Evolution of Comparative Advantage in the 21st Century](https://www.shinnosuke-kikuchi.com/files/research/slide-KIKUCHI-skill-trade.pdf) (by S. Kikuchi)
 - [Efficient range estimation with NDB interpreted code](https://dydra.com/data/els2026/els-2026-retzlaff-efficient-range-estimation-with-ndb-ic_slides_20260522T154456-CEST_published__d55fc286.pdf) (by M. Retzlaff)
 - [A Lisp dialect for NDB interpreted code](https://dydra.com/data/els2026/els-2026-retzlaff-a-lisp-dialect-for-ndb-ic_slides_20260522T154456-CEST_published__d55fc286.pdf)  (by M. Retzlaff)
-- [u* = √uv: The Full-Employment Rate of Unemployment in the United States](https://pascalmichaillat.org/13p.pdf) (by P. Michaillat and E. Saez)
 - [An Economical Business-Cycle Model](https://pascalmichaillat.org/7p.pdf) (by P. Michaillat and E. Saez)
 - [Beveridgean Unemployment Gap](https://pascalmichaillat.org/9p.pdf) (by P. Michaillat and E. Saez)
 - [Pricing under Fairness Concerns](https://pascalmichaillat.org/8p.pdf) (by E. Eyster, K. Madarasz, and P. Michaillat)
